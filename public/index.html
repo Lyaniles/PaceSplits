@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pace Calculator</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
+
+    </head>
+
+<div class="calculator-card">
+  <h2>Pace Calculator</h2>
+  
+  <label>Distance (km)</label>
+  <input type="number" id="distance" placeholder="e.g. 5">
+
+  
+  <label>Goal Time (MM:SS)</label>
+  <div class="time-inputs">
+    <input type="number" id="minutes" placeholder="Min">
+    <input type="number" id="seconds" placeholder="Sec">
+  </div>
+  
+  <button onclick="calculatePace()">Calculate Splits</button>
+  
+  <div id="results">
+    </div>
+</div>
